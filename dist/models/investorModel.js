@@ -1,4 +1,4 @@
-import { db } from '../database/dbManager';
+import { db } from '../database/dbManager.js';
 export const invalidToken = [];
 export function addInvestorFromDB(data) {
     return new Promise((resolve, reject) => {

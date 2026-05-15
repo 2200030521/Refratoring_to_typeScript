@@ -1,5 +1,5 @@
-import { addInvestorFromDB, fetchInvestorById, loginInvestorFromDb, logoutInvestorFromDb, invalidToken, getInvestorHoldings, getInvestorNetworth, } from "../models/investorModel";
-import { signJWT } from "../utility/authManager";
+import { addInvestorFromDB, fetchInvestorById, loginInvestorFromDb, logoutInvestorFromDb, invalidToken, getInvestorHoldings, getInvestorNetworth, } from "../models/investorModel.js";
+import { signJWT } from "../utility/authManager.js";
 export const addInvestor = async (req, res) => {
     try {
         const investor = await addInvestorFromDB(req.body);

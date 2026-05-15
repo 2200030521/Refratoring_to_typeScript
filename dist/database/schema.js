@@ -1,4 +1,4 @@
-import { db } from "./dbManager";
+import { db } from "./dbManager.js";
 db.run(`CREATE TABLE IF NOT EXISTS  investor (
 investor_id varchar(10) PRIMARY KEY ,
 first_name varchar ,

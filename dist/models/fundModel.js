@@ -1,4 +1,4 @@
-import { db } from "../database/dbManager";
+import { db } from "../database/dbManager.js";
 export function addFundToDB(data) {
     return new Promise((resolve, reject) => {
         const { fund_name, amc_id, category, latest_nav, } = data;

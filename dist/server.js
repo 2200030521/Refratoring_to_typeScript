@@ -1,10 +1,10 @@
 import express from "express";
 import cors from "cors";
 import cookieParser from "cookie-parser";
-import investorRoute from './routes/investorRoute';
-import fundRoute from "./routes/fundRoute";
-import sipRoute from "./routes/sipRoute";
-import "./database/schema";
+import investorRoute from './routes/investorRoute.js';
+import fundRoute from "./routes/fundRoute.js";
+import sipRoute from "./routes/sipRoute.js";
+import "./database/schema.js";
 const app = express();
 app.use(cors({
     origin: "http://localhost:3000",
@@ -18,3 +18,4 @@ app.use("/api/sips", sipRoute);
 app.listen(4000, () => {
     console.log("Server running on port 4000");
 });
+export default app;

@@ -1,4 +1,4 @@
-import { db } from "../database/dbManager";
+import { db } from "../database/dbManager.js";
 export function createSip(data) {
     return new Promise((resolve, reject) => {
         const { investor_id, fund_id, sip_amount, sip_date, start_date, } = data;

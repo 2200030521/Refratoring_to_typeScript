@@ -1,5 +1,5 @@
 import jwt from 'jsonwebtoken';
-const { invalidToken } = require('../models/investorModel');
+import { invalidToken } from '../models/investorModel.js';
 const secret = 'mysecret';
 export function signJWT(payload) {
     try {

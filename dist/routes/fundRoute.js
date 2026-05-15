@@ -1,5 +1,5 @@
 import express from "express";
-import { addFund, getFunds, updateFundNav, } from "../controllers/fundController";
+import { addFund, getFunds, updateFundNav, } from "../controllers/fundController.js";
 const router = express.Router();
 router.post("/", addFund);
 router.get("/", getFunds);

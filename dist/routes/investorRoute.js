@@ -1,5 +1,5 @@
 import express from 'express';
-import { addInvestor, getInvestorById, loginInvestor, logoutInvestor, getHoldings, getNetworth } from '../controllers/investorController';
+import { addInvestor, getInvestorById, loginInvestor, logoutInvestor, getHoldings, getNetworth } from '../controllers/investorController.js';
 const router = express.Router();
 router.post('/', addInvestor);
 router.get('/:investorId', getInvestorById);

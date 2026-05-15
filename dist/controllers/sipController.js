@@ -1,4 +1,4 @@
-import { createSip, getSipByIdFromDB, processSip, getSipTransactions, getAllTransactionFromDb, } from "../models/sipModel";
+import { createSip, getSipByIdFromDB, processSip, getSipTransactions, getAllTransactionFromDb, } from "../models/sipModel.js";
 export const addSip = async (req, res) => {
     try {
         const result = await createSip(req.body);

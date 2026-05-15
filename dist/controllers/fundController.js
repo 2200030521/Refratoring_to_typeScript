@@ -1,4 +1,4 @@
-import { addFundToDB, fetchFunds, updateNav, } from "../models/fundModel";
+import { addFundToDB, fetchFunds, updateNav, } from "../models/fundModel.js";
 export const addFund = async (req, res) => {
     try {
         const result = await addFundToDB(req.body);

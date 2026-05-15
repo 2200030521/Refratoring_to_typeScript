@@ -1,5 +1,5 @@
 import express from 'express';
-import { addSip, getAllTransactions, getTransactions, processSipInstallment, getSipById } from '../controllers/sipController';
+import { addSip, getAllTransactions, getTransactions, processSipInstallment, getSipById } from '../controllers/sipController.js';
 const router = express.Router();
 router.post('/', addSip);
 router.get('/transactions', getAllTransactions);
